@@ -1,4 +1,8 @@
 #!/bin/bash
+export DEBIAN_FRONTEND=noninteractive
+DEBIAN_FRONTEND=noninteractive
+export TERM=xterm
+
 python3 -m venv .venv
 sleep 2
 source .venv/bin/activate
